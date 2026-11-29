@@ -15,11 +15,11 @@
             "id": 207645083,
             "language": "TypeScript",
             "license": "MIT",
-            "last_commit": "2026-11-28T16:18:42Z",
+            "last_commit": "2026-11-28T18:49:25Z",
             "open_issues": 139,
             "owner": "TanStack",
             "repo": "query",
-            "stars": 50692,
+            "stars": 50716,
             "topics": [
               "async",
               "cache",
@@ -57,7 +57,7 @@
             "open_issues": 105,
             "owner": "haishanh",
             "repo": "yacd",
-            "stars": 4833,
+            "stars": 4832,
             "topics": []
           },
           "first_seen": "2026-08-28T19:33:11.130Z"
@@ -78,7 +78,7 @@
             "open_issues": 43,
             "owner": "rainbow-me",
             "repo": "rainbow",
-            "stars": 4401,
+            "stars": 4402,
             "topics": [
               "defi",
               "ethereum",
@@ -396,7 +396,7 @@
     }
   ],
   "metadata": {
-    "last_updated": "2026-11-28T16:20:03.574Z",
+    "last_updated": "2026-11-29T16:27:19.717Z",
     "original_repository_info": {
       "archived": false,
       "description": "A collection of awesome things regarding the React Query ecosystem",
