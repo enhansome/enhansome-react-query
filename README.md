@@ -1,16 +1,16 @@
 # Awesome React Query with stars
 
-* [React Query](https://github.com/tannerlinsley/react-query) ⭐ 50,762 | 🐛 140 | 🌐 TypeScript | 📅 2026-12-01
+* [React Query](https://github.com/tannerlinsley/react-query) ⭐ 50,796 | 🐛 141 | 🌐 TypeScript | 📅 2026-12-03
   * [Dev Tools](https://github.com/tannerlinsley/react-query-devtools) ⚠️ Archived
   * [Documentation](https://react-query.tanstack.com/)
-  * [Discussions](https://github.com/tannerlinsley/react-query/discussions) ⭐ 50,762 | 🐛 140 | 🌐 TypeScript | 📅 2026-12-01
+  * [Discussions](https://github.com/tannerlinsley/react-query/discussions) ⭐ 50,796 | 🐛 141 | 🌐 TypeScript | 📅 2026-12-03
   * [React Query Essentials Source Code](https://github.com/tannerlinsley/react-query-essentials) ⭐ 443 | 🐛 144 | 🌐 JavaScript | 📅 2023-01-06
 
 ## Applications
 
-* [Official Library Examples](https://github.com/tannerlinsley/react-query/tree/master/examples) ⭐ 50,762 | 🐛 140 | 🌐 TypeScript | 📅 2026-12-01
+* [Official Library Examples](https://github.com/tannerlinsley/react-query/tree/master/examples) ⭐ 50,796 | 🐛 141 | 🌐 TypeScript | 📅 2026-12-03
 * [Yet Another Clash Dasbhoard](https://github.com/haishanh/yacd) ⭐ 4,831 | 🐛 105 | 🌐 TypeScript | 📅 2024-02-08
-* [Rainbow: Ethereum Wallet](https://github.com/rainbow-me/rainbow) ⭐ 4,401 | 🐛 46 | 🌐 TypeScript | 📅 2026-12-02
+* [Rainbow: Ethereum Wallet](https://github.com/rainbow-me/rainbow) ⭐ 4,401 | 🐛 45 | 🌐 TypeScript | 📅 2026-12-03
 * [Bookshelf App](https://github.com/kentcdodds/bookshelf) ⭐ 2,685 | 🐛 0 | 🌐 JavaScript | 📅 2026-03-10
 * [Hacker Tab Extension](https://github.com/huchenme/hacker-tab-extension) ⭐ 361 | 🐛 26 | 🌐 JavaScript | 📅 2023-01-06
 * [Blog Example](https://github.com/tannerlinsley/react-query-blog-refactor-example) ⭐ 224 | 🐛 12 | 🌐 JavaScript | 📅 2023-01-06
@@ -43,4 +43,4 @@
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-03._
